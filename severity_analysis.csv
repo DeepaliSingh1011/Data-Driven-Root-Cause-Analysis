@@ -1,0 +1,4 @@
+Severity,fault_count,avg_mttr
+High,388,6.94
+Medium,585,3.94
+Low,624,1.99
